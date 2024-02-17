@@ -27,3 +27,4 @@ public static final Grenade gravityGrenade = new Grenade(
             Settings.GRAVITY_GRENADE_DO_DISPENSER
     );
 }}}
+Settings.SomeThing is just settings from config
